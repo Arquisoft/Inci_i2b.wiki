@@ -1,4 +1,4 @@
-## 16th March 2018
+## 16th April 2018
 ### Incidence Manager - Section 2.3 (Carmen)
 * In the list of attributes, added "kind" which represents the agent kind.
 * Removed the part about scheduled sensor incidents, as our implementation does not take into account the incidents schedules or periods.
